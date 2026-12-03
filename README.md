@@ -18,3 +18,11 @@ Installeren: `pip install git+https://github.com/clardale/nl-schoolvakanties`
 Liever een overzicht in de browser of een agenda om te abonneren? Zie [Schoolvakanties 2026 tot 2030](https://zzp.clardale.com/schoolvakanties) (per regio, met `.ics`).
 
 Licentie: MIT.
+
+## Agenda abonneren en JSON
+
+Abonneer in Google Agenda, Apple Agenda of Outlook op een van deze adressen:
+[noord](https://raw.githubusercontent.com/clardale/nl-schoolvakanties/main/data/noord.ics),
+[midden](https://raw.githubusercontent.com/clardale/nl-schoolvakanties/main/data/midden.ics),
+[zuid](https://raw.githubusercontent.com/clardale/nl-schoolvakanties/main/data/zuid.ics).
+Alles als JSON (`schooljaar -> vakantie -> regio -> {van, tot}`): [`data/schoolvakanties.json`](data/schoolvakanties.json).

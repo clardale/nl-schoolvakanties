@@ -1,0 +1,188 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nl-schoolvakanties//schoolvakanties//NL
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Schoolvakanties regio zuid
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P30D
+BEGIN:VEVENT
+UID:herfstvakantie-2026-2027-zuid@nl-schoolvakanties
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261026
+SUMMARY:Herfstvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kerstvakantie-2026-2027-zuid@nl-schoolvakanties
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270104
+SUMMARY:Kerstvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:voorjaarsvakantie-2026-2027-zuid@nl-schoolvakanties
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270222
+SUMMARY:Voorjaarsvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meivakantie-2026-2027-zuid@nl-schoolvakanties
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270503
+SUMMARY:Meivakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zomervakantie-2026-2027-zuid@nl-schoolvakanties
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270906
+SUMMARY:Zomervakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:herfstvakantie-2027-2028-zuid@nl-schoolvakanties
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271101
+SUMMARY:Herfstvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kerstvakantie-2027-2028-zuid@nl-schoolvakanties
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20280110
+SUMMARY:Kerstvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:voorjaarsvakantie-2027-2028-zuid@nl-schoolvakanties
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280306
+SUMMARY:Voorjaarsvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meivakantie-2027-2028-zuid@nl-schoolvakanties
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280429
+DTEND;VALUE=DATE:20280508
+SUMMARY:Meivakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zomervakantie-2027-2028-zuid@nl-schoolvakanties
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280904
+SUMMARY:Zomervakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:herfstvakantie-2028-2029-zuid@nl-schoolvakanties
+DTSTAMP:20280101T000000Z
+DTSTART;VALUE=DATE:20281021
+DTEND;VALUE=DATE:20281030
+SUMMARY:Herfstvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kerstvakantie-2028-2029-zuid@nl-schoolvakanties
+DTSTAMP:20280101T000000Z
+DTSTART;VALUE=DATE:20281223
+DTEND;VALUE=DATE:20290108
+SUMMARY:Kerstvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:voorjaarsvakantie-2028-2029-zuid@nl-schoolvakanties
+DTSTAMP:20280101T000000Z
+DTSTART;VALUE=DATE:20290210
+DTEND;VALUE=DATE:20290219
+SUMMARY:Voorjaarsvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meivakantie-2028-2029-zuid@nl-schoolvakanties
+DTSTAMP:20280101T000000Z
+DTSTART;VALUE=DATE:20290428
+DTEND;VALUE=DATE:20290507
+SUMMARY:Meivakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zomervakantie-2028-2029-zuid@nl-schoolvakanties
+DTSTAMP:20280101T000000Z
+DTSTART;VALUE=DATE:20290714
+DTEND;VALUE=DATE:20290827
+SUMMARY:Zomervakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:herfstvakantie-2029-2030-zuid@nl-schoolvakanties
+DTSTAMP:20290101T000000Z
+DTSTART;VALUE=DATE:20291013
+DTEND;VALUE=DATE:20291022
+SUMMARY:Herfstvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kerstvakantie-2029-2030-zuid@nl-schoolvakanties
+DTSTAMP:20290101T000000Z
+DTSTART;VALUE=DATE:20291222
+DTEND;VALUE=DATE:20300107
+SUMMARY:Kerstvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:voorjaarsvakantie-2029-2030-zuid@nl-schoolvakanties
+DTSTAMP:20290101T000000Z
+DTSTART;VALUE=DATE:20300223
+DTEND;VALUE=DATE:20300304
+SUMMARY:Voorjaarsvakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meivakantie-2029-2030-zuid@nl-schoolvakanties
+DTSTAMP:20290101T000000Z
+DTSTART;VALUE=DATE:20300427
+DTEND;VALUE=DATE:20300506
+SUMMARY:Meivakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zomervakantie-2029-2030-zuid@nl-schoolvakanties
+DTSTAMP:20290101T000000Z
+DTSTART;VALUE=DATE:20300706
+DTEND;VALUE=DATE:20300819
+SUMMARY:Zomervakantie (zuid)
+URL:https://zzp.clardale.com/schoolvakanties
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

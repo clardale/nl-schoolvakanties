@@ -17,6 +17,8 @@ Installeren: `pip install git+https://github.com/clardale/nl-schoolvakanties`
 
 Liever een overzicht in de browser of een agenda om te abonneren? Zie [Schoolvakanties 2026 tot 2030](https://zzp.clardale.com/schoolvakanties) (per regio, met `.ics`).
 
+Als dataset (csv, met de feestdagen erbij): [Hugging Face](https://huggingface.co/datasets/clardale/nl-feestdagen-schoolvakanties) en [Kaggle](https://www.kaggle.com/datasets/clardale/nl-feestdagen-schoolvakanties) (CC0).
+
 Licentie: MIT.
 
 ## Agenda abonneren en JSON
